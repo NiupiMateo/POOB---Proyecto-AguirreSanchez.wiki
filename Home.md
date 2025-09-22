@@ -20,7 +20,7 @@ public void accordingASShouldNotMoveIfRobotDoesNotExist() {
 Caso 2 – accordingASShouldHandleMultipleLinesInMarathonInput
 
 Descripción:
-El simulador debe ser capaz de procesar correctamente múltiples líneas de entrada mediante el método `createFromMarathonInput`, creando las tiendas correspondientes según el formato especificado.
+El simulador debe ser capaz de procesar correctamente múltiples líneas de entrada, creando las tiendas correspondientes según el formato especificado.
 
 Código:
 ```java
