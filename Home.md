@@ -1,4 +1,4 @@
-*Casos de Prueba - SilkRoad Simulator*
+Casos de Prueba - SilkRoad Simulator
 
 Caso 1 – accordingASShouldNotMoveIfRobotDoesNotExist
 
