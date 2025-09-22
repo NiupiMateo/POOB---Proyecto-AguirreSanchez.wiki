@@ -3,7 +3,9 @@ Caso 1 – accordingASShouldNotMoveIfRobotDoesNotExist
 Descripción:
 Si se intenta mover un robot que no existe en el simulador, la operación no debe alterar la ganancia ni lanzar excepciones.
 
-Código sugerido:
+Código:
+
+```java
 @Test
 public void accordingASShouldNotMoveIfRobotDoesNotExist() {
     SilkRoadSimulator sim = new SilkRoadSimulator(30);
@@ -13,14 +15,18 @@ public void accordingASShouldNotMoveIfRobotDoesNotExist() {
 
     assertEquals("La ganancia debe seguir en 0 si el robot no existe", 0, sim.getProfit());
 }
+```
 
+---
 
 Caso 2 – accordingASShouldChooseFirstStoreWhenProfitIsEqual
 
 Descripción:
 Cuando dos tiendas generan la misma rentabilidad, el robot debe elegir la primera tienda registrada (la de menor id).
 
-Código sugerido:
+Código:
+
+```java
 @Test
 public void accordingASShouldChooseFirstStoreWhenProfitIsEqual() {
     SilkRoadSimulator sim = new SilkRoadSimulator(30);
@@ -35,7 +41,9 @@ public void accordingASShouldChooseFirstStoreWhenProfitIsEqual() {
     String info = sim.getRouteInfo();
     assertTrue("Debe elegir la tienda 1 en caso de empate", info.contains("id=1"));
 }
+```
 
+---
 
 Caso 3 – accordingASShouldHandleMultipleLinesInMarathonInput
 
@@ -43,6 +51,8 @@ Descripción:
 Si se ingresan múltiples líneas de entrada estilo maratón, el simulador debe registrar todas las tiendas correspondientes.
 
 Código sugerido:
+
+```java
 @Test
 public void accordingASShouldHandleMultipleLinesInMarathonInput() {
     SilkRoadSimulator sim = new SilkRoadSimulator(50);
@@ -59,4 +69,4 @@ public void accordingASShouldHandleMultipleLinesInMarathonInput() {
     assertTrue("Debe existir tienda con id=2", info.contains("id=2"));
     assertTrue("Debe existir tienda con id=3", info.contains("id=3"));
 }
-0
+```
